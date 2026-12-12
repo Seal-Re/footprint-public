@@ -36801,3 +36801,5 @@
 {"ts": "2026-12-12T17:59:19+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25096, "trigger": "heartbeat"}
 {"ts": "2026-12-12T17:59:17+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25096, "trigger": "heartbeat"}
 {"ts": "2026-12-12T17:59:21+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25096, "trigger": "heartbeat"}
+{"ts": "2026-12-12T17:59:37+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25098, "trigger": "heartbeat"}
+{"ts": "2026-12-12T17:59:41+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25098, "trigger": "heartbeat"}
