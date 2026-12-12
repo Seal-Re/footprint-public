@@ -38102,3 +38102,8 @@
 {"ts": "2026-12-12T23:26:35+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25559, "trigger": "heartbeat"}
 {"ts": "2026-12-12T23:26:43+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25560, "trigger": "heartbeat"}
 {"ts": "2026-12-12T23:26:40+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25559, "trigger": "heartbeat"}
+{"ts": "2026-12-12T23:56:44+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25561, "trigger": "heartbeat"}
+{"ts": "2026-12-12T23:56:44+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25561, "trigger": "heartbeat"}
+{"ts": "2026-12-12T23:56:44+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25561, "trigger": "heartbeat"}
+{"ts": "2026-12-12T23:56:44+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25561, "trigger": "heartbeat"}
+{"ts": "2026-12-12T23:57:12+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 25561, "trigger": "startup"}
