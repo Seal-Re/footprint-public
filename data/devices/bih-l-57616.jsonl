@@ -52900,3 +52900,8 @@
 {"ts": "2026-12-16T14:03:23+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 27845, "trigger": "heartbeat"}
 {"ts": "2026-12-16T14:03:23+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 27845, "trigger": "heartbeat"}
 {"ts": "2026-12-16T14:03:23+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 27845, "trigger": "heartbeat"}
+{"ts": "2026-12-16T14:18:24+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 27846, "trigger": "heartbeat"}
+{"ts": "2026-12-16T14:17:22+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 27846, "trigger": "heartbeat"}
+{"ts": "2026-12-16T14:17:15+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 27846, "trigger": "heartbeat"}
+{"ts": "2026-12-16T14:17:06+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 27846, "trigger": "heartbeat"}
+{"ts": "2026-12-16T14:17:03+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 27846, "trigger": "startup"}
