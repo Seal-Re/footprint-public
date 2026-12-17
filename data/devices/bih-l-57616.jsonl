@@ -57060,3 +57060,11 @@
 {"ts": "2026-12-17T20:56:58+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28104, "trigger": "heartbeat"}
 {"ts": "2026-12-17T20:56:58+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28104, "trigger": "heartbeat"}
 {"ts": "2026-12-17T20:56:59+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28104, "trigger": "heartbeat"}
+{"ts": "2026-12-17T20:57:00+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28104, "trigger": "heartbeat"}
+{"ts": "2026-12-17T20:57:02+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28104, "trigger": "heartbeat"}
+{"ts": "2026-12-17T20:57:01+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28104, "trigger": "heartbeat"}
+{"ts": "2026-12-17T21:07:48+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28105, "trigger": "heartbeat"}
+{"ts": "2026-12-17T21:07:50+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28105, "trigger": "heartbeat"}
+{"ts": "2026-12-17T21:07:52+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28105, "trigger": "heartbeat"}
+{"ts": "2026-12-17T21:07:50+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28105, "trigger": "heartbeat"}
+{"ts": "2026-12-17T21:07:45+08:00", "tz": "中国标准时间", "device": "bih-l-57616", "monotonic_id": 28105, "trigger": "startup"}
